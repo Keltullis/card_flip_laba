@@ -1,3 +1,32 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+  text-align: center;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.header {
+  background-color: #00008b;
+  color: #ffffff;
+  padding: 12px 20px 36px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.set-title {
+  margin: 16px 0 20px;
+  font-size: 22px;
+  color: #111111;
+}
+
 .card {
   position: relative;
   display: flex;
@@ -19,7 +48,7 @@
 }
 
 .card::after {
-  content: 'оборотная сторона карточки 1';
+  content: 'оборотная сторона карточки намбер 1';
   position: absolute;
   inset: 0;
   display: flex;
@@ -30,4 +59,10 @@
   border-radius: 10px;
   transform: rotateY(180deg);
   backface-visibility: hidden;
+}
+
+.controls {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #333333;
 }
