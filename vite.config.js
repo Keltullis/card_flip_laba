@@ -1,5 +1,5 @@
 export default {
 
-    base: 'Карточка_лабораторная'
+    base: '/card_flip_laba/'
     
     }
